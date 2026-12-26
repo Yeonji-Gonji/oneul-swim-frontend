@@ -1,7 +1,7 @@
 # 오늘수영 (oneul-swim)
 
 전국 공공 수영장의 **지금 자유수영 가능 여부 · 시간표 · 요금 · 위치**를 지도에서 한눈에 보여주는 PWA.
-배포: https://oneul-swim.vercel.app · 목표·스택: [docs/PROJECT.md](docs/PROJECT.md)
+배포: https://swim.codaloft.com · 목표·스택: [docs/PROJECT.md](docs/PROJECT.md)
 
 - **스택**: Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Kakao Maps · PWA
 - **데이터**: 백엔드 API `GET /pools` 우선, 정적 JSON(`data/pools.json`) 폴백
@@ -31,7 +31,7 @@ NEXT_PUBLIC_GA_ID=<GA4 측정 ID, 선택>
 
 | 키                             | 역할                          | 없을 때                                                       |
 | ------------------------------ | ----------------------------- | ------------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL`         | 메타·사이트맵·OG 의 기준 URL  | `https://oneul-swim.vercel.app` 폴백                          |
+| `NEXT_PUBLIC_SITE_URL`         | 메타·사이트맵·OG 의 기준 URL  | `https://swim.codaloft.com` 폴백                              |
 | `NEXT_PUBLIC_API_URL`          | 백엔드 API 주소               | 정적 `data/pools.json` 폴백, 제보는 전송 없이 접수 UX 만 동작 |
 | `NEXT_PUBLIC_KAKAO_MAP_KEY`    | 카카오 지도 JavaScript 키     | 지도 대신 권역 핀 버튼 폴백                                   |
 | `NEXT_PUBLIC_KAKAO_REST_KEY`   | 어드민 카카오 로그인(REST 키) | 어드민은 토큰 직접 입력 폴백                                  |
@@ -42,17 +42,17 @@ NEXT_PUBLIC_GA_ID=<GA4 측정 ID, 선택>
 
 ## 스크립트
 
-| 명령              | 설명                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
-| `pnpm dev`        | 개발 서버                                                                                                          |
-| `pnpm build`      | 프로덕션 빌드                                                                                                      |
-| `pnpm start`      | 빌드 결과 실행                                                                                                     |
-| `pnpm lint`       | ESLint                                                                                                             |
-| `pnpm typecheck`  | `tsc --noEmit` 타입 검사                                                                                           |
-| `pnpm test`       | vitest 단위테스트(`lib/pools.test.ts`·`lib/regions.test.ts`)                                                       |
-| `pnpm check`      | PR 을 올리기 전에 돌리는 일괄 검사. lint → typecheck → test → build 순서이고 CI 가 같은 명령을 돌린다              |
-| `pnpm format`     | Prettier 로 고치기. 검사만 하려면 `pnpm format:check`. 제외 목록은 `.prettierignore`(`docs/`·`data/`·`public/`)    |
-| `pnpm test:smoke` | 배포된 URL(`SMOKE_URL`)에 Playwright 스모크. 수동 실행은 `SMOKE_URL=https://oneul-swim.vercel.app pnpm test:smoke` |
+| 명령              | 설명                                                                                                            |
+| ----------------- | --------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev`        | 개발 서버                                                                                                       |
+| `pnpm build`      | 프로덕션 빌드                                                                                                   |
+| `pnpm start`      | 빌드 결과 실행                                                                                                  |
+| `pnpm lint`       | ESLint                                                                                                          |
+| `pnpm typecheck`  | `tsc --noEmit` 타입 검사                                                                                        |
+| `pnpm test`       | vitest 단위테스트(`lib/pools.test.ts`·`lib/regions.test.ts`)                                                    |
+| `pnpm check`      | PR 을 올리기 전에 돌리는 일괄 검사. lint → typecheck → test → build 순서이고 CI 가 같은 명령을 돌린다           |
+| `pnpm format`     | Prettier 로 고치기. 검사만 하려면 `pnpm format:check`. 제외 목록은 `.prettierignore`(`docs/`·`data/`·`public/`) |
+| `pnpm test:smoke` | 배포된 URL(`SMOKE_URL`)에 Playwright 스모크. 수동 실행은 `SMOKE_URL=https://swim.codaloft.com pnpm test:smoke`  |
 
 ## 구조
 

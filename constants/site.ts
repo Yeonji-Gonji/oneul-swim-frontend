@@ -3,7 +3,7 @@
  * 배포 도메인은 Vercel 환경변수 NEXT_PUBLIC_SITE_URL로 주입(미설정 시 폴백).
  */
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://oneul-swim.vercel.app'
+  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://swim.codaloft.com'
 ).replace(/\/$/, '');
 
 export const SITE_NAME = '오늘수영';

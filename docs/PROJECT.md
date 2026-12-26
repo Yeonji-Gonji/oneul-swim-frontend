@@ -20,9 +20,9 @@ type: project-overview
 
 | 구성 | 스택 | 배포 | 안내 |
 | --- | --- | --- | --- |
-| 웹앱(이 리포) | Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Kakao Maps SDK · Web Push · PWA(manifest·sw.js) · pnpm | Vercel `https://oneul-swim.vercel.app`, main push 자동 배포 | [README](../README.md) |
+| 웹앱(이 리포) | Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Kakao Maps SDK · Web Push · PWA(manifest·sw.js) · pnpm | Vercel `https://swim.codaloft.com`, main push 자동 배포 | [README](../README.md) |
 | 테스트 | vitest(단위) · Playwright(배포 후 운영 URL 스모크) | GitHub Actions `ci.yml`·`smoke.yml` | [README](../README.md) "CI/CD" |
-| 백엔드 API | 별도 리포 [oneul-swim-backend](https://github.com/Yeonji-Gonji/oneul-swim-backend) | `NEXT_PUBLIC_API_URL` = `https://oneul-swim.duckdns.org` | 백엔드 `docs/OPERATIONS.md` |
+| 백엔드 API | 별도 리포 [oneul-swim-backend](https://github.com/Yeonji-Gonji/oneul-swim-backend) | `NEXT_PUBLIC_API_URL` = `https://swim-api.codaloft.com` | 백엔드 `docs/OPERATIONS.md` |
 | 정적 폴백 데이터 | `data/pools.json` | 번들에 포함 | `lib/pools-data.ts` |
 
 ## 참고 문서
