@@ -10,7 +10,7 @@ export default defineConfig({
   retries: 1, // 배포 직후 CDN 첫 요청 지연 대비
   reporter: process.env.CI ? [['list'], ['github']] : 'list',
   use: {
-    baseURL: process.env.SMOKE_URL ?? 'https://oneul-swim.vercel.app',
+    baseURL: process.env.SMOKE_URL ?? 'https://swim.codaloft.com',
     locale: 'ko-KR',
     timezoneId: 'Asia/Seoul',
   },

@@ -10,7 +10,7 @@ on:
       url:
         description: 검사할 URL
         required: false
-        default: https://oneul-swim.vercel.app
+        default: https://swim.codaloft.com
 
 concurrency:
   group: smoke-${{ github.event.deployment.id || github.run_id }}
@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      SMOKE_URL: ${{ inputs.url || 'https://oneul-swim.vercel.app' }}
+      SMOKE_URL: ${{ inputs.url || 'https://swim.codaloft.com' }}
     steps:
       - uses: actions/checkout@v7
         with:
